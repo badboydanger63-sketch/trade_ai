@@ -1,0 +1,6 @@
+{
+  "name": "TradeMaster AI",
+  "description": "AI-powered market analysis, live technical indicators, chart vision, and trade risk management terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
